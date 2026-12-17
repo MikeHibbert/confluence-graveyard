@@ -1,0 +1,7 @@
+node_modules/
+*.bak
+_video/
+.env
+.env.*
+build.log
+capture.err

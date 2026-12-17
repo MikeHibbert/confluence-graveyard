@@ -1,0 +1,22 @@
+{
+  "name": "gravekeeper-codegeist-2026",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Confluence Graveyard - a Confluence Forge app (Codegeist 2026) that surfaces stale pages and retires them one at a time with obituary receipts. WHY this edit (work_57399ddf15): package.json was a stale Plan Doctor scaffold whose deps lacked @forge/api, @forge/kvs and @forge/bridge, so forge deploy could not bundle src/resolver.",
+  "main": "src/resolver/retire.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lint": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "^6.0.0",
+    "@forge/kvs": "^1.0.0",
+    "@forge/bridge": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "*"
+  }
+}
